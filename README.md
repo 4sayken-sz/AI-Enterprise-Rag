@@ -51,3 +51,6 @@ streamlit run app.py
 * **Semantic Caching:** Replacing the exact-match `SQLiteCache` with vector-based Semantic Caching (e.g., `LangChain SemanticCache`) to handle human phrasing variations and drastically reduce API latency.
 * **Advanced RAG Structure:** Implementing `MarkdownHeaderTextSplitter` and Parent Document Retrieval (small-to-big chunking) to solve the "Chunk Boundary Problem" and ensure long stack traces aren't split during ingestion.
 * **Conversational Memory:** Expanding the LangGraph `GraphState` to ingest the Streamlit `st.session_state` chat history, giving the Copilot true multi-turn contextual awareness for prolonged debugging sessions.
+
+## Live Demo
+https://ai-enterprise-rag-imdmo4ccx2bs8igsyxv6p9.streamlit.app/
