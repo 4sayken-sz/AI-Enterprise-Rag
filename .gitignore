@@ -1,0 +1,6 @@
+venv/
+ignore/
+.env
+__pycache__
+.langchain.db
+bm25_index.pkl
